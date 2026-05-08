@@ -1,0 +1,107 @@
+body{
+    margin: 0;
+    padding: 0;
+    background: #273172be;
+    font-family: Arial, Helvetica, sans-serif;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-box{
+    width: 320px;
+    text-align: center;
+}
+
+.user-icon{
+    width: 120px;
+    height: 120px;
+    border: 3px solid #911c9e;
+    border-radius: 50%;
+    margin: auto;
+    margin-bottom: 30px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.user-icon i{
+    font-size: 60px;
+    color: #251ee5;
+}
+
+.input-box{
+    border: 2px solid #922a82;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    padding: 12px;
+
+    display: flex;
+    align-items: center;
+
+    background: transparent;
+}
+
+.input-box i{
+    color: #6b2f99;
+    font-size: 18px;
+}
+
+.input-box input{
+    border: none;
+    outline: none;
+    background: transparent;
+    margin-left: 10px;
+    width: 100%;
+    font-size: 20px;
+    color: #070e13;
+}
+
+#togglePassword{
+    cursor: pointer;
+}
+.options{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+    margin-bottom: 25px;
+    color: #030105;
+}
+
+.options a{
+    text-decoration: none;
+    color: #190111;
+}
+
+button{
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    background: #762e7a;
+    color: rgb(0, 0, 0);
+    font-size: 30px;
+    cursor: pointer;
+}
+
+button:hover{
+    background: #614ab6;
+}
+.icono-usuario{
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.icono-usuario img{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+}
+h2{
+    text-align: center;
+    color: #6b0b26;
+}
